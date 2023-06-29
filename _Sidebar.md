@@ -1,0 +1,1 @@
+[rocm_smi_lib docs](https://rocm.docs.amd.com/projects/rocm_smi_lib/en/latest/)
